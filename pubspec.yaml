@@ -1,0 +1,27 @@
+name: teaching_coach
+description: AI-Powered Teaching Coach - Formative coaching feedback for teachers
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  percent_indicator: ^4.2.3
+  record: ^5.0.4
+  audioplayers: ^5.2.1
+  shared_preferences: ^2.2.2
+  http: ^1.1.2
+  intl: ^0.18.1
+  uuid: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true

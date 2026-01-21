@@ -1,0 +1,1 @@
+ /Users/edwardamoah/Downloads/teaching_coach_flutter/build/0ff1ee0d5f7cda14ef9d6eeab00fd447/dart_build_result.json:  /Users/edwardamoah/Downloads/teaching_coach_flutter/.dart_tool/package_config.json /Users/edwardamoah/Downloads/teaching_coach_flutter/pubspec.yaml /opt/homebrew/share/flutter/bin/cache/dart-sdk/version
